@@ -25,16 +25,16 @@ export default function SellCarPage() {
           </p>
 
           <div className="bg-muted p-4 md:p-6 rounded-xl md:rounded-2xl mb-6">
-            <p className="text-base md:text-lg font-semibold text-foreground mb-0.5">Naiem Bhai</p>
+            <p className="text-base md:text-lg font-semibold text-foreground mb-0.5">Yusuf Bhai</p>
             <p className="text-xs md:text-sm text-muted-foreground mb-3">Founder & Owner</p>
-            <a href="tel:+916362489800" className="text-2xl md:text-3xl font-bold text-primary block hover:underline transition-all">
-              +91 6362489800
+            <a href="tel:+917066966695" className="text-2xl md:text-3xl font-bold text-primary block hover:underline transition-all">
+              +91 7066966695
             </a>
           </div>
 
           <div className="flex flex-col gap-3">
             <a 
-              href="https://wa.me/916362489800" 
+              href="https://wa.me/917066966695" 
               target="_blank" 
               rel="noopener noreferrer"
               className={cn(buttonVariants({ className: "w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold shadow-lg shadow-green-500/20 bg-[#25D366] hover:bg-[#128C7E] text-white" }))}
@@ -42,7 +42,7 @@ export default function SellCarPage() {
               Chat on WhatsApp
             </a>
             <a 
-              href="tel:+916362489800"
+              href="tel:+917066966695"
               className={cn(buttonVariants({ variant: "outline", className: "w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold border-primary text-primary hover:bg-primary/5" }))}
             >
               Call Now

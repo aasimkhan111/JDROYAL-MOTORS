@@ -44,7 +44,7 @@ export default function Hero() {
             animate={{ opacity: [0, 1], y: [20, 0] }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            <p className="text-[#32d87e] font-[cursive] text-3xl md:text-4xl mb-1">Naiem Bhai</p>
+            <p className="text-[#32d87e] font-[cursive] text-3xl md:text-4xl mb-1">Yusuf Bhai</p>
             <p className="text-gray-300 text-sm md:text-base font-medium tracking-wide">Founder & Owner</p>
           </motion.div>
         </div>

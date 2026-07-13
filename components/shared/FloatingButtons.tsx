@@ -43,7 +43,7 @@ export default function FloatingButtons() {
       </AnimatePresence>
 
       <a
-        href="https://wa.me/916362489800" 
+        href="https://wa.me/917066966695" 
         target="_blank" 
         rel="noopener noreferrer"
         className="rounded-full w-14 h-14 shadow-lg shadow-green-500/30 bg-[#25D366] hover:bg-[#128C7E] text-white flex items-center justify-center hover:scale-110 transition-transform duration-300"
@@ -52,7 +52,7 @@ export default function FloatingButtons() {
       </a>
 
       <a
-        href="tel:+916362489800"
+        href="tel:+917066966695"
         className="rounded-full w-14 h-14 shadow-lg shadow-primary/30 bg-primary hover:bg-primary/90 text-white flex items-center justify-center hover:scale-110 transition-transform duration-300 md:hidden"
       >
         <Phone size={28} />

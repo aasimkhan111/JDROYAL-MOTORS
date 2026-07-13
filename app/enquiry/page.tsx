@@ -21,7 +21,7 @@ export default function EnquiryPage() {
               <div>
                 <h3 className="font-semibold text-base md:text-lg mb-1">Our Showroom</h3>
                 <p className="text-muted-foreground text-sm md:text-base leading-relaxed">
-                  Pride Motors Old Mumbai - Pune Road, Kundan Nagar, Kasarwadi, (Nashik-Phata) Pimpri, Pune.
+                  JD Royal Motors Wakad Gaon Road, Shedge Vasti, Ganesh Mandir, Wakad, Pune, Pimpri-Chinchwad, Maharashtra 411057
                 </p>
               </div>
             </div>
@@ -33,9 +33,10 @@ export default function EnquiryPage() {
               <div>
                 <h3 className="font-semibold text-base md:text-lg mb-1">Call Us</h3>
                 <div className="flex flex-col gap-1 text-sm md:text-base">
-                  <a href="tel:+916362489800" className="text-muted-foreground hover:text-primary transition-colors">+91 6362489800</a>
-                  <a href="tel:+917769961883" className="text-muted-foreground hover:text-primary transition-colors">+91 7769961883</a>
-                  <a href="tel:+917559244852" className="text-muted-foreground hover:text-primary transition-colors">+91 7559244852</a>
+                  <a href="tel:+917066966695" className="text-muted-foreground hover:text-primary transition-colors">+91 7066966695</a>
+                  <a href="tel:+917823828320" className="text-muted-foreground hover:text-primary transition-colors">+91 7823828320</a>
+                  <a href="tel:+918007777528" className="text-muted-foreground hover:text-primary transition-colors">+91 8007777528</a>
+                  <a href="tel:+917066966495" className="text-muted-foreground hover:text-primary transition-colors">+91 7066966495</a>
                 </div>
               </div>
             </div>
@@ -46,8 +47,8 @@ export default function EnquiryPage() {
               </div>
               <div>
                 <h3 className="font-semibold text-base md:text-lg mb-1">WhatsApp</h3>
-                <a href="https://wa.me/916362489800" target="_blank" rel="noopener noreferrer" className="text-sm md:text-base text-muted-foreground hover:text-green-500 transition-colors">
-                  +91 6362489800
+                <a href="https://wa.me/917066966695" target="_blank" rel="noopener noreferrer" className="text-sm md:text-base text-muted-foreground hover:text-green-500 transition-colors">
+                  +91 7066966695
                 </a>
               </div>
             </div>
@@ -58,8 +59,8 @@ export default function EnquiryPage() {
               </div>
               <div>
                 <h3 className="font-semibold text-base md:text-lg mb-1">Email</h3>
-                <a href="mailto:sales@pridemotors.com" className="text-sm md:text-base text-muted-foreground hover:text-primary transition-colors">
-                  sales@pridemotors.com
+                <a href="mailto:sales@jdroyalmotors.com" className="text-sm md:text-base text-muted-foreground hover:text-primary transition-colors">
+                  sales@jdroyalmotors.com
                 </a>
               </div>
             </div>
@@ -68,7 +69,7 @@ export default function EnquiryPage() {
           {/* Map Embed */}
           <div className="h-64 md:h-full md:min-h-[400px] rounded-2xl md:rounded-3xl overflow-hidden border border-border shadow-lg md:shadow-xl relative mt-4 md:mt-0">
             <iframe 
-              src="https://maps.google.com/maps?q=Pride+Motors+Old+Mumbai+-+Pune+Road,+Kasarwadi,+Pune&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+              src="https://maps.google.com/maps?q=JD+Royal+Motors+Wakad+Gaon+Road,+Shedge+Vasti,+Ganesh+Mandir,+Wakad,+Pune&t=&z=14&ie=UTF8&iwloc=&output=embed" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
@@ -76,7 +77,7 @@ export default function EnquiryPage() {
               loading="lazy" 
               referrerPolicy="no-referrer-when-downgrade"
               className="absolute inset-0"
-              title="Pride Motors Location"
+              title="JD Royal Motors Location"
             ></iframe>
           </div>
         </div>

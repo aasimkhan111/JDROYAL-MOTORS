@@ -12,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pride Motors | Drive Your Dream Car",
+  title: "JD Royal Motors | Drive Your Dream Car",
   description: "Trusted Used Car Dealer Since 2012. Premium certified cars with transparent deals and easy finance.",
   manifest: "/manifest.json",
 };

@@ -30,7 +30,7 @@ export default function Navbar() {
               <CarFront size={32} strokeWidth={1.5} />
             </div>
             <div className="flex flex-col">
-              <span className="text-white text-xl font-bold tracking-widest leading-none">PRIDE MOTORS</span>
+              <span className="text-white text-xl font-bold tracking-widest leading-none">JD ROYAL MOTORS</span>
               <span className="text-white/70 text-[9px] tracking-widest font-medium uppercase mt-1">Premium Used Cars</span>
             </div>
           </Link>
@@ -45,7 +45,7 @@ export default function Navbar() {
 
           {/* Right Actions */}
           <div className="flex items-center gap-4">
-            <a href="tel:+916362489800" className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white/10 transition-colors">
+            <a href="tel:+917066966695" className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white/10 transition-colors">
               <PhoneCall size={18} />
             </a>
             <div onClick={toggleMenu} role="button" className="w-10 h-10 rounded-full border border-white/20 flex md:hidden items-center justify-center text-white hover:bg-white/10 transition-colors cursor-pointer" suppressHydrationWarning>

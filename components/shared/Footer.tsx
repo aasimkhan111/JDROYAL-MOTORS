@@ -12,7 +12,7 @@ export default function Footer() {
               <div className="bg-primary p-2 rounded-xl text-primary-foreground">
                 <CarFront size={28} />
               </div>
-              <span className="text-2xl font-bold tracking-tight">Pride Motors</span>
+              <span className="text-2xl font-bold tracking-tight">JD Royal Motors</span>
             </Link>
             <p className="text-muted-foreground text-sm leading-relaxed">
               Your trusted partner in finding the perfect premium used car. We offer quality checked, certified cars with transparent deals.
@@ -48,25 +48,27 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex gap-3 text-muted-foreground">
                 <MapPin className="text-primary shrink-0" size={20} />
-                <a href="https://maps.app.goo.gl/V9q1RPUBgUQyDonN9" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                  Pride Motors Old Mumbai - Pune Road, Kundan Nagar, Kasarwadi, (Nashik-Phata) Pimpri, Pune.
+                <a href="https://maps.app.goo.gl/J3yNSYu63VmFNdSb9" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  JD Royal Motors Wakad Gaon Road, Shedge Vasti, Ganesh Mandir, Wakad, Pune, Pimpri-Chinchwad, Maharashtra 411057
                 </a>
               </li>
               <li className="flex gap-3 text-muted-foreground">
                 <MessageCircle className="text-green-500 shrink-0" size={20} />
-                <a href="https://wa.me/916362489800" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
-                  +91 6362489800 (WhatsApp)
+                <a href="https://wa.me/917066966695" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                  +91 7066966695 (WhatsApp)
                 </a>
               </li>
               <li className="flex gap-3 text-muted-foreground">
                 <Phone className="text-primary shrink-0" size={20} />
-                <a href="tel:+917769961883" className="hover:text-primary transition-colors">+91 7769961883</a>
+                <a href="tel:+917823828320" className="hover:text-primary transition-colors">+91 7823828320</a>
                 <span>/</span>
-                <a href="tel:+917559244852" className="hover:text-primary transition-colors">+91 7559244852</a>
+                <a href="tel:+918007777528" className="hover:text-primary transition-colors">+91 8007777528</a>
+                <span>/</span>
+                <a href="tel:+917066966495" className="hover:text-primary transition-colors">+91 7066966495</a>
               </li>
               <li className="flex gap-3 text-muted-foreground">
                 <Mail className="text-primary shrink-0" size={20} />
-                <span>sales@pridemotors.com</span>
+                <span>sales@jdroyalmotors.com</span>
               </li>
             </ul>
           </div>
@@ -80,7 +82,7 @@ export default function Footer() {
             </ul>
             <div className="mt-6 h-48 rounded-xl overflow-hidden border border-border relative">
               <iframe 
-                src="https://maps.google.com/maps?q=Pride+Motors+Old+Mumbai+-+Pune+Road,+Kasarwadi,+Pune&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                src="https://maps.google.com/maps?q=JD+Royal+Motors+Wakad+Gaon+Road,+Shedge+Vasti,+Ganesh+Mandir,+Wakad,+Pune&t=&z=14&ie=UTF8&iwloc=&output=embed" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
@@ -88,14 +90,14 @@ export default function Footer() {
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
                 className="absolute inset-0"
-                title="Pride Motors Location"
+                title="JD Royal Motors Location"
               ></iframe>
             </div>
           </div>
         </div>
 
         <div className="border-t border-border pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Pride Motors. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} JD Royal Motors. All rights reserved.</p>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-foreground transition-colors">Terms of Service</Link>

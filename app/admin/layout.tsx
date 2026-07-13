@@ -21,7 +21,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
       <aside className="w-64 border-r border-white/10 bg-black/40 backdrop-blur-xl flex flex-col p-6">
         <div className="mb-10 flex items-center gap-3">
           <div className="bg-primary p-2 rounded-lg"><Car size={20} className="text-white" /></div>
-          <span className="font-bold text-xl tracking-tight text-white">Pride Motors</span>
+          <span className="font-bold text-xl tracking-tight text-white">JD Royal Motors</span>
         </div>
 
         <nav className="flex-1 space-y-2">

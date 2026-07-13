@@ -129,7 +129,7 @@ export default function CarDetailsClient({ params }: { params: Promise<{ id: str
               <div className="mt-8 bg-muted/50 rounded-2xl p-4 flex items-start gap-4 border border-border/50">
                 <ShieldCheck className="text-primary mt-1 shrink-0" size={24} />
                 <div>
-                  <h4 className="font-semibold text-foreground">Pride Motors Promise</h4>
+                  <h4 className="font-semibold text-foreground">JD Royal Motors Promise</h4>
                   <p className="text-sm text-muted-foreground">1-Year Warranty • 15-Day Return • 200-Point Inspection</p>
                 </div>
               </div>
