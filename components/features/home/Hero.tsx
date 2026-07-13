@@ -10,7 +10,7 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/40 to-transparent z-10" />
         {/* Hero Image */}
         <img
-          src="/7.png"
+          src="/pridemotors/7.png"
           alt="Premium Showroom"
           className="absolute right-0 top-20 h-[calc(100%-5rem)] w-full md:w-2/3 object-cover object-top opacity-100"
         />

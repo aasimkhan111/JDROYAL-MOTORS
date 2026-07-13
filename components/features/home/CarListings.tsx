@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 const DUMMY_CARS = [
   {
     id: "1",
-    image: "/wagonr.png",
+    image: "/pridemotors/wagonr.png",
     brand: "Maruti",
     model: "Wagon R 1.0",
     variant: "VDi • AMT",
@@ -22,7 +22,7 @@ const DUMMY_CARS = [
   },
   {
     id: "2",
-    image: "/i20.png",
+    image: "/pridemotors/i20.png",
     brand: "Hyundai",
     model: "i20 Sportz",
     variant: "1.2 Petrol",
@@ -37,7 +37,7 @@ const DUMMY_CARS = [
   },
   {
     id: "3",
-    image: "/amaze.png",
+    image: "/pridemotors/amaze.png",
     brand: "Honda",
     model: "Amaze VX",
     variant: "i-DTEC",
@@ -52,7 +52,7 @@ const DUMMY_CARS = [
   },
   {
     id: "4",
-    image: "/dzire.png",
+    image: "/pridemotors/dzire.png",
     brand: "Maruti",
     model: "Dzire ZXi+",
     variant: "AMT",
