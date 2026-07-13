@@ -1,8 +1,9 @@
 "use client";
 
 import { useForm } from "react-hook-form";
-import { UploadCloud, CheckCircle2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { CheckCircle2 } from "lucide-react";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 export default function SellCarPage() {
   return (
@@ -32,16 +33,20 @@ export default function SellCarPage() {
           </div>
 
           <div className="flex flex-col gap-3">
-            <Button asChild className="w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold shadow-lg shadow-green-500/20 bg-[#25D366] hover:bg-[#128C7E] text-white">
-              <a href="https://wa.me/916362489800" target="_blank" rel="noopener noreferrer">
-                Chat on WhatsApp
-              </a>
-            </Button>
-            <Button asChild variant="outline" className="w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold border-primary text-primary hover:bg-primary/5">
-              <a href="tel:+916362489800">
-                Call Now
-              </a>
-            </Button>
+            <a 
+              href="https://wa.me/916362489800" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className={cn(buttonVariants({ className: "w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold shadow-lg shadow-green-500/20 bg-[#25D366] hover:bg-[#128C7E] text-white" }))}
+            >
+              Chat on WhatsApp
+            </a>
+            <a 
+              href="tel:+916362489800"
+              className={cn(buttonVariants({ variant: "outline", className: "w-full h-12 md:h-14 rounded-xl text-base md:text-lg font-semibold border-primary text-primary hover:bg-primary/5" }))}
+            >
+              Call Now
+            </a>
           </div>
         </div>
       </div>

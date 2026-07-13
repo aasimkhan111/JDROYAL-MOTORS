@@ -42,25 +42,21 @@ export default function FloatingButtons() {
         )}
       </AnimatePresence>
 
-      <Button
-        asChild
+      <a
+        href="https://wa.me/916362489800" 
+        target="_blank" 
+        rel="noopener noreferrer"
         className="rounded-full w-14 h-14 shadow-lg shadow-green-500/30 bg-[#25D366] hover:bg-[#128C7E] text-white flex items-center justify-center hover:scale-110 transition-transform duration-300"
-        suppressHydrationWarning
       >
-        <a href="https://wa.me/916362489800" target="_blank" rel="noopener noreferrer">
-          <MessageCircle size={28} />
-        </a>
-      </Button>
+        <MessageCircle size={28} />
+      </a>
 
-      <Button
-        asChild
+      <a
+        href="tel:+916362489800"
         className="rounded-full w-14 h-14 shadow-lg shadow-primary/30 bg-primary hover:bg-primary/90 text-white flex items-center justify-center hover:scale-110 transition-transform duration-300 md:hidden"
-        suppressHydrationWarning
       >
-        <a href="tel:+916362489800">
-          <Phone size={28} />
-        </a>
-      </Button>
+        <Phone size={28} />
+      </a>
     </div>
   );
 }
